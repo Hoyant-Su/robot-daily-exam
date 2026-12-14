@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-14",
   "currency": "CNY",
   "usdToCny": 7,
   "daysPerModelMode": 60,
-  "daysPerSceneMode": 140,
+  "daysPerSceneMode": 150,
   "modelCosts": {
     "gpt-6.2-astra": {
       "label": "gpt-6.2-astra",
@@ -79,72 +79,72 @@
   "executionMinutes": {
     "home": {
       "nav": {
-        "wall": 132,
-        "robot": 12.4
+        "wall": 131,
+        "robot": 11.7
       },
       "motors": {
-        "wall": 147,
-        "robot": 12.6
+        "wall": 145,
+        "robot": 11.9
       }
     },
     "office": {
       "nav": {
-        "wall": 96,
-        "robot": 12.1
+        "wall": 98,
+        "robot": 11.5
       },
       "motors": {
         "wall": 111,
-        "robot": 15.2
+        "robot": 14.3
       }
     },
     "hospital": {
       "nav": {
-        "wall": 100,
-        "robot": 17.4
+        "wall": 101,
+        "robot": 16.4
       },
       "motors": {
-        "wall": 99,
-        "robot": 15.9
+        "wall": 101,
+        "robot": 15.0
       }
     },
     "library": {
       "nav": {
-        "wall": 109,
-        "robot": 14.3
+        "wall": 110,
+        "robot": 13.6
       },
       "motors": {
         "wall": 114,
-        "robot": 16.8
+        "robot": 15.8
       }
     },
     "restaurant": {
       "nav": {
-        "wall": 97,
-        "robot": 15.1
+        "wall": 99,
+        "robot": 14.3
       },
       "motors": {
         "wall": 119,
-        "robot": 16.5
+        "robot": 15.5
       }
     },
     "supermarket": {
       "nav": {
-        "wall": 127,
-        "robot": 13.8
+        "wall": 131,
+        "robot": 13.3
       },
       "motors": {
-        "wall": 149,
-        "robot": 13.8
+        "wall": 151,
+        "robot": 13.0
       }
     },
     "all": {
       "nav": {
-        "wall": 110,
-        "robot": 14.2
+        "wall": 111,
+        "robot": 13.5
       },
       "motors": {
         "wall": 123,
-        "robot": 15.1
+        "robot": 14.2
       }
     }
   },
@@ -204,6 +204,10 @@
     "qwen3.8-flash--claude-code": {
       "motors": 10570658,
       "nav": 8619353
+    },
+    "gemini-4-carbon": {
+      "nav": 3557746,
+      "motors": 2838357
     }
   },
   "modelExecutionMinutes": {
@@ -345,6 +349,16 @@
       "nav": {
         "wall": 80.8089184,
         "robot": 16.4550694
+      }
+    },
+    "gemini-4-carbon": {
+      "nav": {
+        "wall": 132.0533333,
+        "robot": 3.5340833
+      },
+      "motors": {
+        "wall": 130.4011111,
+        "robot": 1.8137639
       }
     }
   }
