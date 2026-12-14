@@ -74,6 +74,11 @@
       "label": "qwen3.8-flash--claude-code",
       "motors": 5.68809,
       "nav": 3.96847
+    },
+    "gemini-4-carbon": {
+      "label": "gemini-4-carbon",
+      "nav": 211.71,
+      "motors": 173.54
     }
   },
   "executionMinutes": {
